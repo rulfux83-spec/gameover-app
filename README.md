@@ -1,22 +1,35 @@
 # Game Over · official downloads and documents
 
-## Game Over 2.1.1
+## Game Over 2.1.4
 
 | App | Simulator | Download |
 |---|---|---|
-| Game Over AMS2 | Automobilista 2 | [GameOver_AMS2_Setup_2.1.1.exe](../../releases/latest) |
-| Game Over Assetto Corsa | Assetto Corsa | [GameOver_AC_Setup_2.1.1.exe](../../releases/latest) |
-| Game Over iRacing | iRacing | [GameOver_iRacing_Setup_2.1.1.exe](../../releases/latest) |
-| Game Over Assetto Corsa EVO | Assetto Corsa EVO | [GameOver_EVO_Setup_2.1.1.exe](../../releases/latest) |
-| Game Over App (all-in-one) | All of them | [GameOverApp_Setup_2.1.1.exe](../../releases/latest) |
+| Game Over AMS2 | Automobilista 2 | [GameOver_AMS2_Setup_2.1.4.exe](../../releases/latest) |
+| Game Over Assetto Corsa | Assetto Corsa | [GameOver_AC_Setup_2.1.4.exe](../../releases/latest) |
+| Game Over iRacing | iRacing | [GameOver_iRacing_Setup_2.1.4.exe](../../releases/latest) |
+| Game Over Assetto Corsa EVO | Assetto Corsa EVO | [GameOver_EVO_Setup_2.1.4.exe](../../releases/latest) |
+| Game Over App (all-in-one) | All of them | [GameOverApp_Setup_2.1.4.exe](../../releases/latest) |
 
 The all-in-one edition is also on the [Microsoft Store](https://apps.microsoft.com/detail/9NK3W4BXX27S). Each dedicated app only loads its own simulator and can be installed side by side with the others.
 
-- [What's new in 2.1.1](../../releases/tag/v2.1.1)
+- [What's new in 2.1.4](../../releases/tag/v2.1.4)
 - [OverTake page](https://www.overtake.gg/downloads/game-over-app-simracing.87690/)
 - [Privacy policy](PRIVACIDAD.md) · [Terms of use](TERMINOS.md)
 
 ## Screenshots
+
+**New in 2.1.4: fighter jets over the grid (Manager 3D)**
+
+![Fighter jets over the grid](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.1.4/3d_00_fighter_jets_36.png)
+
+**New in 2.1.4: Live overlay, TV Broadcast design**
+
+![Live overlay TV Broadcast](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.1.4/30_live_tv.png)
+
+**New in 2.1.4: Relative with track status and fuel**
+
+![Relative overlay](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.1.4/30_relative_tv.png)
+
 
 **New: iRacing event rules on your Relative**
 
