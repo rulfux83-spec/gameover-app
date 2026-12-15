@@ -20,22 +20,22 @@ The all-in-one edition is also on the [Microsoft Store](https://apps.microsoft.c
 
 **Game Over: overlays, career and online rooms**
 
-![Game Over: overlays, career and online rooms](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3/hero_all.jpg)
+![Game Over: overlays, career and online rooms](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3u2/hero_all.jpg)
 
 **Assetto Corsa**
 
-![Assetto Corsa](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3/hero_ac.jpg)
+![Assetto Corsa](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3u2/hero_ac.jpg)
 
 **Automobilista 2**
 
-![Automobilista 2](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3/hero_ams2.jpg)
+![Automobilista 2](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3u2/hero_ams2.jpg)
 
 **iRacing**
 
-![iRacing](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3/hero_iracing.jpg)
+![iRacing](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3u2/hero_iracing.jpg)
 
 **Assetto Corsa EVO**
 
-![Assetto Corsa EVO](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3/hero_evo.jpg)
+![Assetto Corsa EVO](https://raw.githubusercontent.com/rulfux83-spec/gameover-app/main/screenshots/2.2.3u2/hero_evo.jpg)
 
 Free during the beta. Not affiliated with or endorsed by iRacing.com Motorsport Simulations, Reiza Studios or Kunos Simulazioni.
